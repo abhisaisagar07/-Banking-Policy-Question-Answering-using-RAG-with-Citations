@@ -1,0 +1,21 @@
+Loaded 22 chunks
+  PASS  at least 15 chunks loaded from the 5 policy documents
+  PASS  min balance: answered
+  PASS  min balance: Rs. 1,000 in answer
+  PASS  min balance: cited from savings policy, Page 2
+  PASS  savings interest: 3.0 percent in answer
+  PASS  KYC identity: PAN in answer
+  PASS  KYC identity: cited from kyc policy
+  PASS  loan eligibility: salary Rs. 25,000 in answer
+  PASS  loan eligibility: cited from personal loan policy
+  PASS  credit card late fee: Rs. 500 in answer
+  PASS  credit card late fee: cited from credit card policy
+  PASS  credit card minimum due: 5 percent in answer
+  PASS  FD premature: penalty of 1 percent in answer
+  PASS  FD premature: cited from fixed deposit policy
+  PASS  FD senior citizen: 0.50 percent in answer
+  PASS  out-of-scope (hostel fee): refused
+  PASS  out-of-scope (cricket): refused
+
+17 passed, 0 failed
+p13 exit 0

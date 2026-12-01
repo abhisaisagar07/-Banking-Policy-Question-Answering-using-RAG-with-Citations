@@ -1,0 +1,35 @@
+Banking Policy Assistant (P13 - RAG with Citations)
+Loaded 22 policy chunks from 5 documents.
+
+Q: What is the minimum balance for a savings account?
+A: The minimum balance for a savings account is Rs. 1,000 for metro and urban branches and Rs. 500 for semi-urban and rural branches. If the balance falls below the minimum balance, a penalty of Rs. 50 per month is charged.
+Sources:
+  - savings_account_policy.txt, Page 2, Section 2.1 - Minimum balance for a savings account
+
+Q: Which documents are accepted as identity proof for KYC?
+A: The identity proof documents accepted for KYC are PAN card, Aadhaar card, passport, voter ID card and driving licence. A PAN card is compulsory for high-value transactions above Rs. 50,000. The address proof documents accepted for KYC are Aadhaar card, passport, driving licence, voter ID card and a utility bill that is not older than two months, such as an electricity bill or telephone bill.
+Sources:
+  - kyc_policy.txt, Page 1, Section 1.2 - Identity proof documents accepted for KYC
+  - kyc_policy.txt, Page 2, Section 2.1 - Address proof documents accepted for KYC
+
+Q: What is the eligibility for a personal loan?
+A: To be eligible for a personal loan, the applicant must be between 21 and 60 years of age and must be a salaried employee with a minimum monthly salary of Rs. 25,000. The applicant should have a total work experience of at least 2 years. A personal loan can be taken for an amount from Rs. 50,000 to Rs. 10,00,000. The personal loan interest rate starts at 11.5 percent per annum. The repayment tenure of a personal loan is from 12 months to 60 months. The processing fee for a personal loan is 1 percent of the loan amount. If an EMI is not paid on time, a late payment charge of 2 percent of the overdue EMI amount is applied. Prepayment of a personal loan is allowed after 12 EMIs without any prepayment penalty.
+Sources:
+  - personal_loan_policy.txt, Page 1, Section 1.1 - Eligibility for a personal loan
+  - personal_loan_policy.txt, Page 2, Section 2.1 - Personal loan amount, interest rate and tenure
+  - personal_loan_policy.txt, Page 2, Section 2.2 - Personal loan charges
+
+Q: What is the late payment fee for a credit card?
+A: If the credit card bill is not paid by the due date, a late payment fee of Rs. 500 is charged. Interest of 3.5 percent per month is charged on the unpaid credit card amount until it is fully paid.
+Sources:
+  - credit_card_policy.txt, Page 2, Section 2.1 - Credit card late payment fee and interest
+
+Q: What is the penalty for premature withdrawal of a fixed deposit?
+A: If a fixed deposit is withdrawn before its maturity date, it is called a premature withdrawal, and a penalty of 1 percent is deducted from the applicable interest rate for the period the deposit was actually kept.
+Sources:
+  - fixed_deposit_policy.txt, Page 2, Section 2.1 - Premature withdrawal of a fixed deposit
+
+Q: What is the hostel fee for first year students?
+A: I don't have this information in the banking policy documents. Please ask about savings accounts, KYC, personal loans, credit cards or fixed deposits.
+
+Demo finished.
