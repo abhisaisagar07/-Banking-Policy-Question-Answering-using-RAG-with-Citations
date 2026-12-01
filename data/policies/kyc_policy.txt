@@ -1,0 +1,26 @@
+KYC POLICY
+Sample Bank - Sample policy document created for an academic project (P13).
+These are sample rules for learning RAG, not the policy of any real bank.
+
+--- Page 1 ---
+Section 1.1 - What is KYC
+KYC means Know Your Customer. Every customer must prove identity and address
+before opening any bank account, so that the bank can prevent fraud, money
+laundering and identity theft.
+
+Section 1.2 - Identity proof documents accepted for KYC
+The identity proof documents accepted for KYC are PAN card, Aadhaar card,
+passport, voter ID card and driving licence. A PAN card is compulsory for
+high-value transactions above Rs. 50,000.
+
+--- Page 2 ---
+Section 2.1 - Address proof documents accepted for KYC
+The address proof documents accepted for KYC are Aadhaar card, passport,
+driving licence, voter ID card and a utility bill that is not older than
+two months, such as an electricity bill or telephone bill.
+
+Section 2.2 - Re-KYC and updating KYC
+Low-risk customers must update KYC once every 10 years, medium-risk
+customers once every 8 years, and high-risk customers once every 2 years.
+If a customer does not complete re-KYC when asked, the account can be
+temporarily frozen until the updated documents are submitted.

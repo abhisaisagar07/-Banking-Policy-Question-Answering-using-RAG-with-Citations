@@ -1,0 +1,27 @@
+PERSONAL LOAN POLICY
+Sample Bank - Sample policy document created for an academic project (P13).
+These are sample rules for learning RAG, not the policy of any real bank.
+
+--- Page 1 ---
+Section 1.1 - Eligibility for a personal loan
+To be eligible for a personal loan, the applicant must be between 21 and
+60 years of age and must be a salaried employee with a minimum monthly
+salary of Rs. 25,000. The applicant should have a total work experience
+of at least 2 years.
+
+Section 1.2 - Documents needed for a personal loan
+The documents needed for a personal loan are identity proof, address proof,
+the last 3 months of salary slips, and bank statements for the last
+6 months showing salary credit.
+
+--- Page 2 ---
+Section 2.1 - Personal loan amount, interest rate and tenure
+A personal loan can be taken for an amount from Rs. 50,000 to Rs. 10,00,000.
+The personal loan interest rate starts at 11.5 percent per annum. The
+repayment tenure of a personal loan is from 12 months to 60 months.
+
+Section 2.2 - Personal loan charges
+The processing fee for a personal loan is 1 percent of the loan amount.
+If an EMI is not paid on time, a late payment charge of 2 percent of the
+overdue EMI amount is applied. Prepayment of a personal loan is allowed
+after 12 EMIs without any prepayment penalty.

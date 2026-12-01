@@ -1,0 +1,25 @@
+FIXED DEPOSIT POLICY
+Sample Bank - Sample policy document created for an academic project (P13).
+These are sample rules for learning RAG, not the policy of any real bank.
+
+--- Page 1 ---
+Section 1.1 - Opening a fixed deposit
+A fixed deposit can be opened with a minimum deposit of Rs. 1,000. The
+tenure of a fixed deposit is from 7 days to 10 years. Any savings account
+holder can open a fixed deposit at any branch or through internet banking.
+
+Section 1.2 - Fixed deposit interest rates
+The fixed deposit interest rate depends on the tenure of the deposit.
+Senior citizens receive an additional interest of 0.50 percent per annum
+above the normal fixed deposit interest rate.
+
+--- Page 2 ---
+Section 2.1 - Premature withdrawal of a fixed deposit
+If a fixed deposit is withdrawn before its maturity date, it is called a
+premature withdrawal, and a penalty of 1 percent is deducted from the
+applicable interest rate for the period the deposit was actually kept.
+
+Section 2.2 - Nomination for a fixed deposit
+Every fixed deposit should have a nominee. The nominee is the person who
+receives the fixed deposit amount if the account holder passes away. A
+nominee can be added or changed at any time before maturity.

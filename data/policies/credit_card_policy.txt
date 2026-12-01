@@ -1,0 +1,25 @@
+CREDIT CARD POLICY
+Sample Bank - Sample policy document created for an academic project (P13).
+These are sample rules for learning RAG, not the policy of any real bank.
+
+--- Page 1 ---
+Section 1.1 - Eligibility for a credit card
+To be eligible for a credit card, the applicant must be at least 21 years
+of age with a minimum monthly income of Rs. 30,000 and a good credit score
+of 700 or above.
+
+Section 1.2 - Credit card billing and minimum due
+The credit card bill is generated every month on the billing date, and the
+payment due date is 20 days after the bill date. The minimum amount due is
+5 percent of the total outstanding amount shown in the bill.
+
+--- Page 2 ---
+Section 2.1 - Credit card late payment fee and interest
+If the credit card bill is not paid by the due date, a late payment fee of
+Rs. 500 is charged. Interest of 3.5 percent per month is charged on the
+unpaid credit card amount until it is fully paid.
+
+Section 2.2 - Credit card cash withdrawal charges
+Cash withdrawal using a credit card at an ATM is charged a cash advance fee
+of 2.5 percent of the withdrawn amount or Rs. 500, whichever is higher.
+Interest on a cash advance starts from the day of withdrawal itself.

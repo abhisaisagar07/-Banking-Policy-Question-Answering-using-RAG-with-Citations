@@ -1,0 +1,35 @@
+SAVINGS ACCOUNT POLICY
+Sample Bank - Sample policy document created for an academic project (P13).
+These are sample rules for learning RAG, not the policy of any real bank.
+
+--- Page 1 ---
+Section 1.1 - Who can open a savings account
+Any resident individual who is 18 years of age or older can open a savings
+account. A minor who is 10 years of age or older can open a savings account
+that is operated by the minor, and a minor below 10 years can have an account
+operated by a parent or legal guardian.
+
+Section 1.2 - Documents needed to open a savings account
+The customer must complete KYC with one identity proof such as PAN card,
+Aadhaar card or passport, and one address proof such as Aadhaar card,
+passport, driving licence or a recent utility bill.
+
+--- Page 2 ---
+Section 2.1 - Minimum balance for a savings account
+The minimum balance for a savings account is Rs. 1,000 for metro and urban
+branches and Rs. 500 for semi-urban and rural branches. If the balance falls
+below the minimum balance, a penalty of Rs. 50 per month is charged.
+
+Section 2.2 - Interest rate on a savings account
+A savings account earns interest at 3.0 percent per annum. Interest is
+calculated on the daily closing balance and is credited to the account every
+three months, that is, quarterly.
+
+--- Page 3 ---
+Section 3.1 - ATM transactions for a savings account
+A savings account holder gets 5 free ATM transactions per month at the bank's
+own ATMs. After the free limit, each ATM cash withdrawal is charged Rs. 21.
+
+Section 3.2 - Debit card charges for a savings account
+The debit card annual fee for a savings account is Rs. 200 per year. A
+replacement debit card, if the card is lost, is issued for a fee of Rs. 300.
