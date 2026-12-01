@@ -1,50 +1,96 @@
-# -Banking-Policy-Question-Answering-using-RAG-with-Citations
-Banking Policy Question Answering using RAG with Citations
-Domain: Finance
+# Banking Policy Question Answering using RAG with Citations
 
-1. Simple meaning
-A banking chatbot that answers questions only from real banking policy documents — and with every answer, it shows the proof: which document, which page, which line it took the answer from. That proof is called a citation.
+**Project P13 · Generative AI (25CS2207E) · II BTech, Tri Sem 5, Section 8 · KL University Hyderabad · A.Y. 2026–2027**
 
-Example:
+A question-answering assistant that answers banking policy questions **only from the policy documents given to it** — and proves every answer with a citation. If the answer is not in the documents, it says so instead of guessing.
 
-User: What is the minimum balance for a savings account?
-Bot: The minimum balance is ₹1,000 for metro branches.
-Source: Savings Account Policy.pdf, Page 3, Section 2.1
+> Why this matters: a general chatbot can invent banking rules (hallucination). In banking, a wrong rule about a minimum balance, KYC document or loan eligibility is a real problem. This system retrieves the exact policy text first, then answers from that text alone.
 
-2. Problem it solves
-A normal chatbot (like plain ChatGPT/Gemini) can make up wrong banking rules — this is called hallucination. In banking, a wrong answer about fees, loans or KYC is dangerous. Nobody can trust it.
+## Demo
 
-Banking Policy Question Answering using RAG with Citations solves this: the bot is not allowed to answer from its own memory. It must first search the policy documents, answer only from what it finds, and show the source. If the answer is not in the documents, it must say "I don't have this information in the policy documents."
+```
+Q: What is the minimum balance for a savings account?
+A: The minimum balance for a savings account is Rs. 1,000 for metro and urban
+   branches and Rs. 500 for semi-urban and rural branches. ...
+Sources:
+  - savings_account_policy.txt, Page 2, Section 2.1 — Minimum balance
 
-3. What is RAG? (the core concept)
-RAG = Retrieval-Augmented Generation.
+Q: What is the hostel fee for first year students?
+A: I don't have this information in the banking policy documents.
+   Please ask about savings accounts, KYC, personal loans, credit cards
+   or fixed deposits.
+```
 
-3 simple steps:
-Retrieve — search the documents for the parts related to the question
-Augment — give those parts to the LLM along with the question
-Generate — the LLM writes the answer using only those parts
-Flow:
+Full demo output: [`results/output.txt`](results/output.txt)
 
+## How it works
 
+1. **Load** — 5 sample policy documents (savings account, KYC, personal loan, credit card, fixed deposit) are split into **22 chunks**.
+2. **Retrieve** — TF-IDF retrieval finds the most relevant chunks for each question (headings weighted 2×). No external API, no vector database — zero-install, runs offline.
+3. **Answer** — extractive answers: the exact retrieved policy text, with a citation (document, page, section) for every answer.
+4. **Refuse** — two guardrails refuse out-of-scope questions (e.g. hostel fees, cricket) instead of hallucinating.
 
-Policy PDFs → cut into small pieces (chunks) → convert to numbers (embeddings) → store in Vector DB
-                                                                                      ↓
-User question → search Vector DB → top 3-4 matching chunks → give to Gemini → answer + citation
+## Verified results
 
-4. How you will build it — step by step
-Collect documents — 4–5 sample banking policy PDFs: Savings Account, KYC Rules, Personal Loan, Credit Card Charges, Fixed Deposit. You can take public policy pages from bank/RBI websites, or we create clean sample PDFs. No real customer data — only policy rules.
-Chunking — split each PDF into small pieces (about 500 words each, with a little overlap), keeping the page number with every piece. This page number is what becomes the citation later.
-Embeddings + Vector DB — convert each piece into a vector (list of numbers that captures meaning) and store in ChromaDB (free, easy on Windows).
-Retrieval — when a question comes, convert it to a vector too, and find the 3–4 closest pieces.
-Answer + Citation — send question + those pieces to Gemini with a strict instruction: "Answer only from this context. Add the document name and page. If not found, say you don't know."
-Simple UI — a Streamlit chat page: question box on top, answer in the middle, sources shown below it.
-Testing — prepare 20 test questions. Check 3 things: Is the answer correct? Is the citation correct? For a question not in the documents, does it refuse instead of guessing?
+Re-verified from a fresh unzip on **23 Nov 2026** (this machine, Python 3.12, standard library only):
 
+| Check | Result |
+|---|---|
+| Automated tests (`python src/test_rag.py`) | **17 passed, 0 failed** |
+| Policy chunks loaded | 22 chunks from 5 documents |
+| Demo questions answered | 5 answered with citations |
+| Out-of-scope questions refused | 2 / 2 (hostel fee, cricket) |
 
-5. Tools 
-Python — main language
-LangChain — connects all the RAG steps
-ChromaDB — vector database
-Gemini — the LLM that writes the final answer
-PyPDF — reads the PDF files
-Streamlit — the chat interface
+See [`results/verified-run-2026-11-23.txt`](results/verified-run-2026-11-23.txt) for the full run log.
+
+## How to run
+
+Python 3.10+ — the core project needs **no extra packages**.
+
+```bash
+python src/main.py --demo     # 6 demo questions (last one is refused on purpose)
+python src/main.py            # interactive mode — ask your own questions
+python src/test_rag.py        # tests — expected: 17 passed, 0 failed
+```
+
+Optional extras (only if you want them):
+
+```bash
+pip install -r src/requirements.txt   # streamlit + google-genai
+streamlit run src/app.py              # chat UI
+```
+
+For Gemini-written answers, copy `src/.env.example` to `src/.env` and add your own `GEMINI_API_KEY`. Never commit a real key — `.env` is excluded by `.gitignore`. Without a key, answers stay extractive, so they cannot be invented.
+
+## Tech
+
+Python (standard library only for the core) · TF-IDF retrieval · RAG with citations · Streamlit (optional UI) · Gemini API (optional, for generative answers)
+
+## Project structure
+
+```
+src/        rag.py, main.py, app.py, test_rag.py, requirements.txt, .env.example
+docs/       synopsis
+data/       5 sample policy documents (see data/DATA_SOURCE.md)
+results/    demo output, test results, verified run log
+reports/    project report
+```
+
+## Team
+
+| Member | Roll No. |
+|---|---|
+| Mekonda Abhi Sai Sagar | 2520090173 |
+
+> Team members, Team ID and supervisor are still to be filled in — they are placeholders in the teacher's repo format (`KLH-CSE-2026-2027-<TeamID>-BankingPolicyRAG`). Do not treat the placeholders as final.
+
+## Status & next steps
+
+- [x] Topic fixed: P13 (14 Nov 2026)
+- [x] Working prototype + 17/17 tests, verified 23 Nov 2026
+- [ ] Fill in team / Team ID / supervisor, then push to GitHub
+- [ ] Next phase: neural embeddings + ChromaDB, official bank policy PDFs, larger evaluation set
+
+## Licence
+
+MIT — see [LICENSE](LICENSE).
