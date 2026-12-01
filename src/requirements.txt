@@ -1,0 +1,10 @@
+# P13 - Banking Policy RAG with Citations
+#
+# The core project (python main.py) needs NO packages at all -
+# it uses only the Python standard library in offline mode.
+#
+# Install these ONLY for the optional extras:
+#   streamlit     -> for the chat UI:  streamlit run app.py
+#   google-genai  -> for Gemini-written answers (needs GEMINI_API_KEY in .env)
+streamlit
+google-genai
